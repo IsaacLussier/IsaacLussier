@@ -1,34 +1,20 @@
-# Isaac's README 
+### Hi, I'm Isaac 👋
 
-Welcome to my GitHub. This semester I am getting myself oriented with GitHub as part of my _Secure Web Apps and Technology_ course at **Western Michigan!**
+Cybersecurity grad (B.S., Western Michigan University) with CompTIA Security+ and 
+Network+ certifications. I like systems that have to actually hold up under pressure — 
+whether that's a scheduler in an OS, a security control, or a business process that 
+breaks when nobody's watching it.
 
-This semester I would like to learn:
-1. How to effectively integrate myself and contribute to secure human-hardware systems
-2. How to contribute meaningfully to other people's projects that I'm interested in via Issues and Forks
-3. What it takes to be ahead of the curve constantly in the ever-evolving worlds of threats and security as it pertains to systems
+**What I'm working on:**
+- 🔐 Security fundamentals — coursework and projects spanning systems, ML-based 
+  detection approaches (SVMs, CNNs, ensemble methods), and applied statistics
+- ⚙️ Practical automation — building lead-capture and follow-up systems for small 
+  service businesses (trades contractors), end to end
+- 🖥️ Low-level systems work — e.g. a CPU scheduler simulator written in Zig
 
-Once I have the hang of it, I'll be excited to commit projects from this course to my profile as well as some previous projects from both in and out of school.
+**Currently exploring:** SOC analyst / security analyst paths, and how automation 
++ security thinking apply to small business operations.
 
-Some languages I'm familiar with so far:
-- C++
-- C
-- Python
-- javascript
+**Languages & tools:** Python · C++ · C · JavaScript/TypeScript · Zig
 
-Excited to update my repos as well as this README in the future. Here's to a good semester!
-
-Follow me on [Linkedin](https://www.linkedin.com/in/isaac-lussier-lifelonglearner/)!
-<!--
-**IsaacLussier/IsaacLussier** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 Connect with me on [LinkedIn](your-linkedin-url-here)
