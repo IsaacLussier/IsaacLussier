@@ -12,8 +12,7 @@ breaks when nobody's watching it.
   service businesses (trades contractors), end to end
 - 🖥️ Low-level systems work — e.g. a CPU scheduler simulator written in Zig
 
-**Currently exploring:** SOC analyst / security analyst paths, and how automation 
-+ security thinking apply to small business operations.
+**Currently exploring:** SOC analyst / security analyst paths, and how automation and security thinking apply to small business operations.
 
 **Languages & tools:** Python · C++ · C · JavaScript/TypeScript · Zig
 
